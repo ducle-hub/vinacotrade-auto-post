@@ -1,0 +1,64 @@
+name: Vinacotrade FB Auto Post
+
+on:
+  schedule:
+    - cron: "23 7 * * *"    # Tin logistics  - 14:23 gio VN
+    - cron: "41 13 * * *"   # Nguon hang VN  - 20:41 gio VN
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "news hoac sourcing"
+        required: true
+        default: news
+        type: choice
+        options: [news, sourcing]
+      dry_run:
+        description: "Chay thu, khong dang len Page"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: autopost
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+
+      - name: Chon che do
+        id: mode
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "mode=${{ inputs.mode }}" >> $GITHUB_OUTPUT
+            echo "dry=${{ inputs.dry_run && '1' || '0' }}" >> $GITHUB_OUTPUT
+          elif [ "${{ github.event.schedule }}" = "23 7 * * *" ]; then
+            echo "mode=news" >> $GITHUB_OUTPUT; echo "dry=0" >> $GITHUB_OUTPUT
+          else
+            echo "mode=sourcing" >> $GITHUB_OUTPUT; echo "dry=0" >> $GITHUB_OUTPUT
+          fi
+
+      - name: Dang bai
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          DRY_RUN: ${{ steps.mode.outputs.dry }}
+        run: python autopost.py ${{ steps.mode.outputs.mode }}
+
+      - name: Luu lich su (tranh dang trung)
+        if: steps.mode.outputs.dry == '0'
+        run: |
+          git config user.name "vinacotrade-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add data/state.json
+          git diff --cached --quiet || (git commit -m "state: ${{ steps.mode.outputs.mode }} $(date -u +%F)" && git push)
