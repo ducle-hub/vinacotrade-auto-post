@@ -55,6 +55,13 @@ jobs:
           DRY_RUN: ${{ steps.mode.outputs.dry }}
         run: python autopost.py ${{ steps.mode.outputs.mode }}
 
+      - name: Anh xem truoc (chi khi chay thu)
+        if: steps.mode.outputs.dry == '1'
+        uses: actions/upload-artifact@v4
+        with:
+          name: preview
+          path: preview/
+
       - name: Luu lich su (tranh dang trung)
         if: steps.mode.outputs.dry == '0'
         run: |
