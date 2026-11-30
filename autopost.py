@@ -94,13 +94,23 @@ def gemini_models():
     return names
 
 
-def _gemini_call(model, body):
-    for attempt in range(3):
-        r = requests.post(f"{GEMINI_BASE}/models/{model}:generateContent", json=body, timeout=120,
-                          headers={"x-goog-api-key": env("GEMINI_API_KEY")})
-        if r.status_code in (429, 500, 503) and attempt < 2:
-            log(f"[!] {model} ban ({r.status_code}), cho {10 * (attempt + 1)}s roi thu lai")
-            time.sleep(10 * (attempt + 1))
+class _Resp:
+    """Ket qua gia khi loi mang (timeout, mat ket noi)."""
+    def __init__(self, err):
+        self.status_code, self.text = 599, f"network error: {err}"
+
+
+def _gemini_call(model, body, timeout=75):
+    r = None
+    for attempt in range(2):
+        try:
+            r = requests.post(f"{GEMINI_BASE}/models/{model}:generateContent", json=body,
+                              timeout=(10, timeout), headers={"x-goog-api-key": env("GEMINI_API_KEY")})
+        except requests.RequestException as e:
+            r = _Resp(e)
+        if r.status_code in (429, 500, 502, 503, 504, 599) and attempt == 0:
+            log(f"[!] {model} chua phan hoi ({r.status_code}), cho 10s roi thu lai")
+            time.sleep(10)
             continue
         return r
     return r
@@ -122,7 +132,7 @@ def gemini_json(prompt):
         model = candidates.pop(0)
         tried.append(model)
         r = _gemini_call(model, body)
-        if r.status_code in (400, 403, 404, 429, 500, 503) and len(tried) < 8:
+        if r.status_code in (400, 403, 404, 429, 500, 502, 503, 504, 599) and len(tried) < 8:
             log(f"[!] Model {model} loi {r.status_code}: {r.text[:200]} -> thu model khac")
             continue
         if r.status_code != 200:
