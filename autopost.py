@@ -8,7 +8,7 @@ mode "sourcing" : chu de nguon hang VN (xoay vong) -> Gemini viet bai -> dang an
 Bien moi truong (dat trong GitHub Secrets):
   FB_PAGE_ID, FB_PAGE_TOKEN, GEMINI_API_KEY        (bat buoc)
   PIXABAY_API_KEY                                   (tuy chon - anh cho bai nguon hang)
-  GEMINI_MODEL   (mac dinh gemini-2.5-flash)
+  GEMINI_MODEL   (de trong = tu dong chon model Flash moi nhat)
   FB_GRAPH_VERSION (mac dinh v24.0)
   DRY_RUN=1      -> chi in bai ra log, khong dang
 """
@@ -30,7 +30,7 @@ CONFIG = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
 STATE_FILE = ROOT / "data" / "state.json"
 UA = "Mozilla/5.0 (compatible; VinacotradeBot/1.0; +https://vinacotrade.com)"
 
-GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
+GEMINI_MODEL = os.getenv("GEMINI_MODEL", "").strip()  # de trong = tu chon model Flash moi nhat
 GRAPH = f"https://graph.facebook.com/{os.getenv('FB_GRAPH_VERSION', 'v24.0')}"
 DRY_RUN = os.getenv("DRY_RUN", "0") == "1"
 
@@ -68,23 +68,69 @@ def env(name):
 
 
 # ---------------------------------------------------------------- Gemini
-def gemini_json(prompt):
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_MODEL}:generateContent"
-    body = {
-        "contents": [{"role": "user", "parts": [{"text": prompt}]}],
-        "generationConfig": {"temperature": 0.7, "responseMimeType": "application/json"},
-    }
+GEMINI_BASE = "https://generativelanguage.googleapis.com/v1beta"
+_SKIP = ("image", "tts", "live", "audio", "embedding", "vision", "thinking", "exp", "robotics", "computer")
+
+
+def _ver(name):
+    m = re.search(r"gemini-(\d+(?:\.\d+)?)", name)
+    return float(m.group(1)) if m else 0.0
+
+
+def gemini_models():
+    """Danh sach model Flash ma key dung duoc, moi nhat truoc (khong phai 'lite' uu tien hon)."""
+    r = requests.get(f"{GEMINI_BASE}/models", timeout=30, params={"pageSize": 200},
+                     headers={"x-goog-api-key": env("GEMINI_API_KEY")})
+    r.raise_for_status()
+    names = []
+    for m in r.json().get("models", []):
+        n = m["name"].split("/", 1)[-1]
+        if "generateContent" not in m.get("supportedGenerationMethods", []):
+            continue
+        if "flash" not in n or any(k in n for k in _SKIP):
+            continue
+        names.append(n)
+    names.sort(key=lambda n: ("preview" in n, "lite" in n, -_ver(n), n))
+    return names
+
+
+def _gemini_call(model, body):
     for attempt in range(3):
-        r = requests.post(url, json=body, timeout=90,
+        r = requests.post(f"{GEMINI_BASE}/models/{model}:generateContent", json=body, timeout=120,
                           headers={"x-goog-api-key": env("GEMINI_API_KEY")})
         if r.status_code in (429, 500, 503) and attempt < 2:
             time.sleep(15 * (attempt + 1))
             continue
-        r.raise_for_status()
-        text = r.json()["candidates"][0]["content"]["parts"][0]["text"]
+        return r
+    return r
+
+
+def gemini_json(prompt):
+    body = {
+        "contents": [{"role": "user", "parts": [{"text": prompt}]}],
+        "generationConfig": {"temperature": 0.7, "responseMimeType": "application/json"},
+    }
+    tried = []
+    candidates = [GEMINI_MODEL] if GEMINI_MODEL else []
+    while True:
+        if not candidates:
+            candidates = [m for m in gemini_models() if m not in tried]
+            log(f"[i] Model Gemini kha dung: {candidates[:5]}")
+            if not candidates:
+                sys.exit("Khong tim thay model Gemini nao dung duoc - kiem tra GEMINI_API_KEY")
+        model = candidates.pop(0)
+        tried.append(model)
+        r = _gemini_call(model, body)
+        if r.status_code in (400, 403, 404) and len(tried) < 6:
+            log(f"[!] Model {model} loi {r.status_code}: {r.text[:200]} -> thu model khac")
+            continue
+        if r.status_code != 200:
+            sys.exit(f"Gemini loi {r.status_code}: {r.text[:500]}")
+        log(f"[i] Dung model: {model}")
+        parts = r.json()["candidates"][0]["content"]["parts"]
+        text = "".join(p.get("text", "") for p in parts if not p.get("thought"))
         text = re.sub(r"^```(json)?|```$", "", text.strip()).strip()
         return json.loads(text)
-    raise RuntimeError("Gemini khong phan hoi")
 
 
 BRAND = CONFIG["brand"]
