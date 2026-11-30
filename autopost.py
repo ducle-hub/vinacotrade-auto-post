@@ -2,7 +2,7 @@
 """
 Vinacotrade Facebook Auto Poster
 --------------------------------
-mode "news"     : RSS logistics -> Gemini tom tat (tieng Anh, co dan nguon) -> dang link post len Page
+mode "news"     : RSS logistics -> Gemini tom tat (tieng Anh, co dan nguon) -> anh vuong + caption len Page
 mode "sourcing" : chu de nguon hang VN (xoay vong) -> Gemini viet bai -> dang anh (Pixabay) hoac text len Page
 
 Bien moi truong (dat trong GitHub Secrets):
@@ -24,6 +24,8 @@ from pathlib import Path
 
 import feedparser
 import requests
+
+from imagegen import build_image
 
 ROOT = Path(__file__).parent
 CONFIG = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
@@ -108,7 +110,7 @@ def _gemini_call(model, body, timeout=75):
                               timeout=(10, timeout), headers={"x-goog-api-key": env("GEMINI_API_KEY")})
         except requests.RequestException as e:
             r = _Resp(e)
-        if r.status_code in (429, 500, 502, 503, 504, 599) and attempt == 0:
+        if r.status_code in (429, 500, 502, 504, 599) and attempt == 0:
             log(f"[!] {model} chua phan hoi ({r.status_code}), cho 10s roi thu lai")
             time.sleep(10)
             continue
@@ -220,11 +222,16 @@ Post structure:
 4. "Source: <source name>" (the link will be attached separately, do not write the URL).
 5. 3-5 hashtags, including #Vinacotrade and #VietnamSourcing.
 {STYLE_RULES}
-Return JSON: {{"index": <number>, "message": "<post text>"}}"""
+Also write:
+- "headline": a punchy English headline for the image, max 12 words, no hashtags/emojis.
+- "image_query": 2-4 English words to search a stock photo that fits the story
+  (e.g. "container port", "cargo ship", "air cargo", "factory workers", "warehouse").
+Return JSON: {{"index": <number>, "message": "<post text>", "headline": "...", "image_query": "..."}}"""
     out = gemini_json(prompt)
     idx = int(out.get("index", 0))
     it = items[idx if 0 <= idx < len(items) else 0]
-    return it, out["message"].strip() + "\n\n" + CTA
+    msg = out["message"].strip() + f"\n\n🔗 Read more: {it['link']}\n\n" + CTA
+    return it, msg, out.get("headline") or it["title"], out.get("image_query") or "container shipping"
 
 
 # ---------------------------------------------------------------- SOURCING
@@ -242,9 +249,10 @@ Post structure:
 5. 4-6 hashtags including #Vinacotrade #VietnamSourcing #MadeInVietnam.
 {STYLE_RULES}
 Avoid repeating these recent post angles: {recent_titles}
-Return JSON: {{"message": "<post text>", "image_query": "<2-4 English words to search a stock photo of this product>"}}"""
+Return JSON: {{"message": "<post text>", "headline": "<punchy image headline, max 10 words>", "image_query": "<2-4 English words to search a stock photo of this product>"}}"""
     out = gemini_json(prompt)
-    return out["message"].strip() + "\n\n" + CTA, out.get("image_query") or topic
+    return (out["message"].strip() + "\n\n" + CTA, out.get("headline") or f"Source {topic} from Vietnam",
+            out.get("image_query") or topic)
 
 
 def pixabay_image(query):
@@ -266,21 +274,20 @@ def pixabay_image(query):
 
 
 # ---------------------------------------------------------------- Facebook
-def fb_post(message, link=None, image_url=None):
+def fb_post(message, image_bytes):
     if DRY_RUN:
+        out = ROOT / "preview"
+        out.mkdir(exist_ok=True)
+        (out / "preview.jpg").write_bytes(image_bytes)
+        (out / "caption.txt").write_text(message, encoding="utf-8")
         log("\n===== DRY RUN (khong dang) =====")
         log(message)
-        log(f"link={link} image={image_url}")
+        log("Anh xem truoc: tai o muc Artifacts > preview")
         return "dry-run"
     page, token = env("FB_PAGE_ID"), env("FB_PAGE_TOKEN")
-    if image_url:
-        r = requests.post(f"{GRAPH}/{page}/photos", timeout=60,
-                          data={"url": image_url, "caption": message, "access_token": token})
-    else:
-        data = {"message": message, "access_token": token}
-        if link:
-            data["link"] = link
-        r = requests.post(f"{GRAPH}/{page}/feed", timeout=60, data=data)
+    r = requests.post(f"{GRAPH}/{page}/photos", timeout=120,
+                      data={"caption": message, "access_token": token},
+                      files={"source": ("post.jpg", image_bytes, "image/jpeg")})
     if r.status_code != 200:
         sys.exit(f"Facebook loi {r.status_code}: {r.text}")
     pid = r.json().get("post_id") or r.json().get("id")
@@ -294,8 +301,9 @@ def run_news(state):
     if not items:
         log("Khong co tin moi phu hop - bo qua lan nay.")
         return
-    it, msg = make_news_post(items)
-    pid = fb_post(msg, link=it["link"])
+    it, msg, headline, query = make_news_post(items)
+    img = build_image(headline, "LOGISTICS NEWS", BRAND, pixabay_image(query))
+    pid = fb_post(msg, img)
     state["seen_links"].append(it["link"])
     state["history"].append({"t": int(time.time()), "mode": "news", "title": it["title"], "id": pid})
 
@@ -305,8 +313,9 @@ def run_sourcing(state):
     idx = state.get("topic_index", 0) % len(topics)
     topic = topics[idx]
     recent = [h["title"] for h in state["history"] if h["mode"] == "sourcing"][-5:]
-    msg, query = make_sourcing_post(topic, recent)
-    pid = fb_post(msg, image_url=pixabay_image(query))
+    msg, headline, query = make_sourcing_post(topic, recent)
+    img = build_image(headline, "VIETNAM SOURCING", BRAND, pixabay_image(query))
+    pid = fb_post(msg, img)
     state["topic_index"] = idx + 1
     state["history"].append({"t": int(time.time()), "mode": "sourcing", "title": topic, "id": pid})
 

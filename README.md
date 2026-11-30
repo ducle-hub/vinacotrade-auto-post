@@ -4,8 +4,10 @@ Mỗi ngày tool đăng 2 bài lên fanpage Vinacotrade, bằng tiếng Anh. Too
 
 | Giờ (VN) | Loại bài | Cách tạo bài |
 |---|---|---|
-| 14:23 | Tin logistics | Lấy RSS (The Loadstar, Splash247, FreightWaves, Vietnam Briefing, VnExpress International) → Gemini chọn tin phù hợp nhất và tóm tắt lại bằng lời mới, có dòng "Source: …" → đăng kèm link bài gốc |
-| 20:41 | Nguồn hàng Việt Nam | Xoay vòng 30 ngành hàng trong `config.json` → Gemini viết bài → đăng kèm ảnh Pixabay (hoặc chỉ text nếu không có key) |
+| 14:23 | Tin logistics | Lấy RSS (The Loadstar, Splash247, FreightWaves, Vietnam Briefing, VnExpress International) → Gemini chọn tin phù hợp nhất và tóm tắt lại bằng lời mới, có dòng "Source: …" → tạo ảnh vuông + caption có link bài gốc |
+| 20:41 | Nguồn hàng Việt Nam | Xoay vòng 30 ngành hàng trong `config.json` → Gemini viết bài → tạo ảnh vuông + caption |
+
+Ảnh vuông 1080×1080 do `imagegen.py` dựng: ảnh Pixabay phía trên, logo trắng góc trái, khối đỏ với nhãn vàng + tiêu đề trắng, footer có icon liên hệ. Logo/font nằm trong thư mục `assets/`.
 
 Cuối mỗi bài đều có lời kêu gọi liên hệ (CTA): website, WhatsApp và email. Tool lưu lịch sử vào `data/state.json` để không đăng trùng tin.
 
@@ -70,7 +72,7 @@ Sau đó tool tự chạy theo lịch, bạn không cần làm gì thêm.
 - **Giờ đăng:** sửa 2 dòng `cron` trong `.github/workflows/autopost.yml` (giờ UTC = giờ VN − 7).
   Nếu đổi cron thì sửa luôn chuỗi `"23 7 * * *"` ở bước "Chon che do" cho khớp.
 - **Văn phong, cấu trúc bài:** sửa prompt trong `autopost.py`, ở các hàm `make_news_post` và `make_sourcing_post`.
-- **Model Gemini:** thêm secret/biến `GEMINI_MODEL` (mặc định `gemini-2.5-flash`).
+- **Model Gemini:** thêm secret/biến `GEMINI_MODEL` (để trống = tool tự chọn model Flash mới nhất mà key dùng được).
 
 ## Lưu ý
 
