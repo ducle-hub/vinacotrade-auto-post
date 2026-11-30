@@ -1,0 +1,55 @@
+{
+  "brand": {
+    "name": "Vinacotrade",
+    "tagline": "Your Vietnam Sourcing Agent",
+    "website": "https://vinacotrade.com",
+    "whatsapp": "+84 866 888 089",
+    "email": "info@vinacotrade.com"
+  },
+  "feeds": [
+    {"name": "The Loadstar",        "url": "https://theloadstar.com/feed/"},
+    {"name": "Splash247",           "url": "https://splash247.com/feed/"},
+    {"name": "FreightWaves",        "url": "https://www.freightwaves.com/news/feed"},
+    {"name": "Vietnam Briefing",    "url": "https://www.vietnam-briefing.com/news/feed/"},
+    {"name": "VnExpress International", "url": "https://e.vnexpress.net/rss/business.rss"}
+  ],
+  "news_max_age_hours": 72,
+  "news_candidates": 25,
+  "priority_keywords": [
+    "vietnam", "asean", "southeast asia", "tariff", "freight rate", "container",
+    "shipping", "port", "air cargo", "supply chain", "sourcing", "export", "import",
+    "red sea", "transpacific", "asia-europe", "ecommerce", "customs"
+  ],
+  "sourcing_topics": [
+    "Robusta coffee beans",
+    "Cashew nuts",
+    "Black pepper and spices",
+    "Jasmine and fragrant rice",
+    "Wooden furniture",
+    "Rattan, bamboo and seagrass handicrafts",
+    "Garments and apparel (OEM/ODM)",
+    "Footwear and sneakers",
+    "Ceramics and pottery (Bat Trang)",
+    "Frozen pangasius and shrimp",
+    "Dried fruits and fruit snacks",
+    "Dragon fruit and fresh tropical fruit",
+    "Coconut products",
+    "Cinnamon and star anise",
+    "Instant noodles and packaged food",
+    "Textiles and yarn",
+    "Bags, backpacks and luggage",
+    "Home textiles and bedding",
+    "Plastic household products",
+    "Stone and marble products",
+    "Electronics components and assembly",
+    "Packaging: paper bags, cartons and eco packaging",
+    "Natural rubber and rubber products",
+    "Tea (green tea, oolong)",
+    "Cosmetics and natural skincare (OEM)",
+    "Steel and metal fabrication",
+    "Lacquerware and home decor",
+    "Silk products",
+    "Seafood snacks and dried seafood",
+    "Wood pellets and biomass"
+  ]
+}
