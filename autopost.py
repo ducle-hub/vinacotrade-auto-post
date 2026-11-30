@@ -99,7 +99,8 @@ def _gemini_call(model, body):
         r = requests.post(f"{GEMINI_BASE}/models/{model}:generateContent", json=body, timeout=120,
                           headers={"x-goog-api-key": env("GEMINI_API_KEY")})
         if r.status_code in (429, 500, 503) and attempt < 2:
-            time.sleep(15 * (attempt + 1))
+            log(f"[!] {model} ban ({r.status_code}), cho {10 * (attempt + 1)}s roi thu lai")
+            time.sleep(10 * (attempt + 1))
             continue
         return r
     return r
@@ -121,7 +122,7 @@ def gemini_json(prompt):
         model = candidates.pop(0)
         tried.append(model)
         r = _gemini_call(model, body)
-        if r.status_code in (400, 403, 404) and len(tried) < 6:
+        if r.status_code in (400, 403, 404, 429, 500, 503) and len(tried) < 8:
             log(f"[!] Model {model} loi {r.status_code}: {r.text[:200]} -> thu model khac")
             continue
         if r.status_code != 200:
