@@ -12,10 +12,23 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageOps
 
 ASSETS = Path(__file__).parent / "assets"
 W = H = 1080
-RED = (200, 16, 30)
-RED_DARK = (150, 8, 20)
-YELLOW = (255, 190, 20)
-WHITE = (255, 255, 255)
+import json
+
+_THEME = json.loads((Path(__file__).parent / "config.json").read_text(encoding="utf-8")).get("theme", {})
+
+
+def _hex(key, default):
+    v = _THEME.get(key, default).lstrip("#")
+    return tuple(int(v[i:i + 2], 16) for i in (0, 2, 4))
+
+
+RED = _hex("primary", "#C8101E")          # khoi chinh
+RED_DARK = _hex("primary_dark", "#96081A")
+YELLOW = _hex("accent", "#FFBE14")       # nhan + vach
+LABEL_TEXT = _hex("accent_text", "#96081A")
+WHITE = _hex("text", "#FFFFFF")
+DIVIDER = _hex("divider", "#EB7878")
+LOGO_MODE = _THEME.get("logo_on_photo", "white")
 
 PHOTO_BOTTOM = 660
 PAD = 60
@@ -67,7 +80,7 @@ def _pattern_bg(w, h):
     bg = Image.new("RGB", (w, h), RED_DARK)
     d = ImageDraw.Draw(bg)
     for x in range(-h, w, 70):
-        d.line([(x, h), (x + h, 0)], fill=(170, 12, 26), width=22)
+        d.line([(x, h), (x + h, 0)], fill=tuple(min(255, int(c * 1.13)) for c in RED_DARK), width=22)
     return bg
 
 
@@ -151,9 +164,13 @@ def build_image(headline, label, brand, photo_url=None):
     img.paste(Image.new("RGB", (W, PHOTO_BOTTOM), (0, 0, 0)), (0, 0), shade)
 
     # --- logo trang goc trai
-    logo = Image.open(ASSETS / "logo_white.png").convert("RGBA")
-    lw_ = 360
-    logo = logo.resize((lw_, int(logo.height * lw_ / logo.width)), Image.LANCZOS)
+    logo = Image.open(ASSETS / "logo.png").convert("RGBA")
+    if LOGO_MODE == "white":  # to trang toan bo logo, giu do trong suot
+        alpha = logo.getchannel("A")
+        logo = Image.new("RGBA", logo.size, (255, 255, 255, 255))
+        logo.putalpha(alpha)
+    scale = min(360 / logo.width, 170 / logo.height)  # logo ngang hay vuong deu vua goc
+    logo = logo.resize((int(logo.width * scale), int(logo.height * scale)), Image.LANCZOS)
     img.paste(logo, (44, 44), logo)
 
     # --- khoi do
@@ -165,7 +182,7 @@ def build_image(headline, label, brand, photo_url=None):
     lw = d.textlength(label, font=fl)
     y = PHOTO_BOTTOM - 20
     d.rounded_rectangle([PAD, y, PAD + lw + 40, y + 48], radius=24, fill=YELLOW)
-    d.text((PAD + 20, y + 24), label, font=fl, fill=RED_DARK, anchor="lm")
+    d.text((PAD + 20, y + 24), label, font=fl, fill=LABEL_TEXT, anchor="lm")
 
     # tieu de
     top = y + 74
@@ -176,7 +193,7 @@ def build_image(headline, label, brand, photo_url=None):
         d.text((PAD, top + i * line_h), line, font=f, fill=WHITE)
 
     # dong lien he (icon + chu)
-    d.line([(PAD, H - 92), (W - PAD, H - 92)], fill=(235, 120, 120), width=2)
+    d.line([(PAD, H - 92), (W - PAD, H - 92)], fill=DIVIDER, width=2)
     _draw_footer(img, d, brand, H - 46)
 
     out = io.BytesIO()

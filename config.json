@@ -6,19 +6,59 @@
     "whatsapp": "+84 866 888 089",
     "email": "info@vinacotrade.com"
   },
+  "theme": {
+    "_ghi_chu": "Ma mau hex. primary=khoi chinh, primary_dark=hoa tiet/nen du phong, accent=nhan + vach ngang, accent_text=chu tren nhan, text=chu tieu de & lien he, divider=duong ke footer, logo_on_photo: white (logo trang) hoac original (logo mau goc)",
+    "primary": "#087E78",
+    "primary_dark": "#065C57",
+    "accent": "#FFCC1C",
+    "accent_text": "#0B4A46",
+    "text": "#FFFFFF",
+    "divider": "#5FB3AD",
+    "logo_on_photo": "white"
+  },
   "feeds": [
-    {"name": "The Loadstar",        "url": "https://theloadstar.com/feed/"},
-    {"name": "Splash247",           "url": "https://splash247.com/feed/"},
-    {"name": "FreightWaves",        "url": "https://www.freightwaves.com/news/feed"},
-    {"name": "Vietnam Briefing",    "url": "https://www.vietnam-briefing.com/news/feed/"},
-    {"name": "VnExpress International", "url": "https://e.vnexpress.net/rss/business.rss"}
+    {
+      "name": "The Loadstar",
+      "url": "https://theloadstar.com/feed/"
+    },
+    {
+      "name": "Splash247",
+      "url": "https://splash247.com/feed/"
+    },
+    {
+      "name": "FreightWaves",
+      "url": "https://www.freightwaves.com/news/feed"
+    },
+    {
+      "name": "Vietnam Briefing",
+      "url": "https://www.vietnam-briefing.com/news/feed/"
+    },
+    {
+      "name": "VnExpress International",
+      "url": "https://e.vnexpress.net/rss/business.rss"
+    }
   ],
   "news_max_age_hours": 72,
   "news_candidates": 25,
   "priority_keywords": [
-    "vietnam", "asean", "southeast asia", "tariff", "freight rate", "container",
-    "shipping", "port", "air cargo", "supply chain", "sourcing", "export", "import",
-    "red sea", "transpacific", "asia-europe", "ecommerce", "customs"
+    "vietnam",
+    "asean",
+    "southeast asia",
+    "tariff",
+    "freight rate",
+    "container",
+    "shipping",
+    "port",
+    "air cargo",
+    "supply chain",
+    "sourcing",
+    "export",
+    "import",
+    "red sea",
+    "transpacific",
+    "asia-europe",
+    "ecommerce",
+    "customs"
   ],
   "sourcing_topics": [
     "Robusta coffee beans",
