@@ -71,7 +71,7 @@ def env(name):
 
 # ---------------------------------------------------------------- Gemini
 GEMINI_BASE = "https://generativelanguage.googleapis.com/v1beta"
-_SKIP = ("image", "tts", "live", "audio", "embedding", "vision", "thinking", "exp", "robotics", "computer")
+_SKIP = ("image", "tts", "live", "audio", "embedding", "vision", "thinking", "exp", "robotics", "computer", "omni")
 
 
 def _ver(name):
@@ -118,32 +118,53 @@ def _gemini_call(model, body, timeout=75):
     return r
 
 
-def gemini_json(prompt):
+def _is_permanent(r):
+    """Loi khong the tu het: model khong ton tai / khong duoc phep / gioi han bang 0."""
+    if r.status_code in (400, 403, 404):
+        return True
+    return r.status_code == 429 and "limit: 0" in r.text
+
+
+def gemini_json(prompt, rounds=4):
     body = {
         "contents": [{"role": "user", "parts": [{"text": prompt}]}],
         "generationConfig": {"temperature": 0.7, "responseMimeType": "application/json"},
     }
-    tried = []
-    candidates = [GEMINI_MODEL] if GEMINI_MODEL else []
-    while True:
-        if not candidates:
-            candidates = [m for m in gemini_models() if m not in tried]
-            log(f"[i] Model Gemini kha dung: {candidates[:5]}")
-            if not candidates:
-                sys.exit("Khong tim thay model Gemini nao dung duoc - kiem tra GEMINI_API_KEY")
-        model = candidates.pop(0)
-        tried.append(model)
-        r = _gemini_call(model, body)
-        if r.status_code in (400, 403, 404, 429, 500, 502, 503, 504, 599) and len(tried) < 8:
-            log(f"[!] Model {model} loi {r.status_code}: {r.text[:200]} -> thu model khac")
-            continue
-        if r.status_code != 200:
-            sys.exit(f"Gemini loi {r.status_code}: {r.text[:500]}")
-        log(f"[i] Dung model: {model}")
-        parts = r.json()["candidates"][0]["content"]["parts"]
-        text = "".join(p.get("text", "") for p in parts if not p.get("thought"))
-        text = re.sub(r"^```(json)?|```$", "", text.strip()).strip()
-        return json.loads(text)
+    dead = set()
+    models = None
+    for rnd in range(1, rounds + 1):
+        if models is None:
+            models = ([GEMINI_MODEL] if GEMINI_MODEL else []) + gemini_models()
+            models = list(dict.fromkeys(models))  # bo trung, giu thu tu
+            log(f"[i] Model Gemini kha dung: {models}")
+        todo = [m for m in models if m not in dead]
+        if not todo:
+            sys.exit("Khong con model Gemini nao dung duoc - kiem tra GEMINI_API_KEY / goi cuoc")
+        log(f"[i] Vong {rnd}/{rounds}: thu {todo}")
+        for model in todo:
+            r = _gemini_call(model, body)
+            if r.status_code == 200:
+                try:
+                    parts = r.json()["candidates"][0]["content"]["parts"]
+                    text = "".join(p.get("text", "") for p in parts if not p.get("thought"))
+                    text = re.sub(r"^```(json)?|```$", "", text.strip()).strip()
+                    out = json.loads(text)
+                    log(f"[i] Dung model: {model}")
+                    return out
+                except Exception as e:
+                    log(f"[!] {model} tra ve du lieu loi ({e}) -> thu model khac")
+                    continue
+            msg = r.text[:160].replace("\n", " ")
+            if _is_permanent(r):
+                dead.add(model)
+                log(f"[!] {model} loi {r.status_code} (bo qua han): {msg}")
+            else:
+                log(f"[!] {model} loi {r.status_code} (tam thoi): {msg}")
+        if rnd < rounds:
+            wait = 60 * rnd
+            log(f"[i] Tat ca model dang ban, cho {wait}s roi thu lai...")
+            time.sleep(wait)
+    sys.exit("Gemini qua tai qua lau - lan chay sau se thu lai")
 
 
 BRAND = CONFIG["brand"]
