@@ -63,7 +63,7 @@ def clean(text, limit=600):
 
 
 def env(name):
-    v = os.getenv(name)
+    v = (os.getenv(name) or "").strip()  # bo dau cach / xuong dong thua khi dan secret
     if not v:
         sys.exit(f"Thieu bien moi truong {name}")
     return v
@@ -256,7 +256,7 @@ Return JSON: {{"message": "<post text>", "headline": "<punchy image headline, ma
 
 
 def pixabay_image(query):
-    key = os.getenv("PIXABAY_API_KEY")
+    key = os.getenv("PIXABAY_API_KEY", "").strip()
     if not key:
         return None
     try:
