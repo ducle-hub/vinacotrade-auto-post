@@ -1,6 +1,7 @@
 {
   "seen_links": [
-    "https://e.vnexpress.net/news/business/stavian-inaugurates-66-5-hectare-industrial-cluster-in-hung-yen-5149749.html"
+    "https://e.vnexpress.net/news/business/stavian-inaugurates-66-5-hectare-industrial-cluster-in-hung-yen-5149749.html",
+    "https://www.freightwaves.com/news/hormuz-crisis-pushes-container-shipping-spot-rates-up-300-to-us-west-coast"
   ],
   "topic_index": 0,
   "history": [
@@ -9,6 +10,12 @@
       "mode": "news",
       "title": "Stavian inaugurates 66.5-hectare industrial cluster in Hung Yen",
       "id": "1417300084809062_122097954321568727"
+    },
+    {
+      "t": 1796116896,
+      "mode": "news",
+      "title": "Hormuz crisis pushes container shipping spot rates up 300% to US West Coast",
+      "id": "588221211031531_122202603050763638"
     }
   ]
 }
