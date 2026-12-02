@@ -4,7 +4,7 @@
     "https://www.freightwaves.com/news/hormuz-crisis-pushes-container-shipping-spot-rates-up-300-to-us-west-coast",
     "https://theloadstar.com/transpac-rates-still-on-the-slide-despite-prospect-of-more-us-tariffs/"
   ],
-  "topic_index": 0,
+  "topic_index": 1,
   "history": [
     {
       "t": 1796026909,
@@ -23,6 +23,12 @@
       "mode": "news",
       "title": "Transpac rates still on the slide, despite prospect of more US tariffs",
       "id": "588221211031531_122202706856763638"
+    },
+    {
+      "t": 1796217468,
+      "mode": "sourcing",
+      "title": "Robusta coffee beans",
+      "id": "588221211031531_122202741686763638"
     }
   ]
 }
