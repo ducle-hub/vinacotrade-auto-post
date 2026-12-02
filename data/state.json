@@ -1,7 +1,8 @@
 {
   "seen_links": [
     "https://e.vnexpress.net/news/business/stavian-inaugurates-66-5-hectare-industrial-cluster-in-hung-yen-5149749.html",
-    "https://www.freightwaves.com/news/hormuz-crisis-pushes-container-shipping-spot-rates-up-300-to-us-west-coast"
+    "https://www.freightwaves.com/news/hormuz-crisis-pushes-container-shipping-spot-rates-up-300-to-us-west-coast",
+    "https://theloadstar.com/transpac-rates-still-on-the-slide-despite-prospect-of-more-us-tariffs/"
   ],
   "topic_index": 0,
   "history": [
@@ -16,6 +17,12 @@
       "mode": "news",
       "title": "Hormuz crisis pushes container shipping spot rates up 300% to US West Coast",
       "id": "588221211031531_122202603050763638"
+    },
+    {
+      "t": 1796197307,
+      "mode": "news",
+      "title": "Transpac rates still on the slide, despite prospect of more US tariffs",
+      "id": "588221211031531_122202706856763638"
     }
   ]
 }
