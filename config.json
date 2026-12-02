@@ -16,6 +16,11 @@
     "divider": "#5FB3AD",
     "logo_on_photo": "white"
   },
+  "schedule": {
+    "_ghi_chu": "Gio Viet Nam. Workflow chay moi gio; tu gio nay tro di, neu hom nay chua co bai loai do thi dang.",
+    "news_hour": 14,
+    "sourcing_hour": 20
+  },
   "feeds": [
     {
       "name": "The Loadstar",
