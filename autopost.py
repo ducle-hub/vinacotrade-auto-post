@@ -20,6 +20,7 @@ import os
 import re
 import sys
 import time
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import feedparser
@@ -35,6 +36,7 @@ UA = "Mozilla/5.0 (compatible; VinacotradeBot/1.0; +https://vinacotrade.com)"
 GEMINI_MODEL = os.getenv("GEMINI_MODEL", "").strip()  # de trong = tu chon model Flash moi nhat
 GRAPH = f"https://graph.facebook.com/{os.getenv('FB_GRAPH_VERSION', 'v24.0')}"
 DRY_RUN = os.getenv("DRY_RUN", "0") == "1"
+VN_TZ = timezone(timedelta(hours=7))
 
 
 # ---------------------------------------------------------------- state
@@ -341,12 +343,35 @@ def run_sourcing(state):
     state["history"].append({"t": int(time.time()), "mode": "sourcing", "title": topic, "id": pid})
 
 
+def _posted_today(state, mode, now_vn):
+    day = now_vn.strftime("%Y-%m-%d")
+    for h in state["history"]:
+        t = datetime.fromtimestamp(h["t"], VN_TZ).strftime("%Y-%m-%d")
+        if h["mode"] == mode and t == day and h.get("id") != "dry-run":
+            return True
+    return False
+
+
+def run_auto(state):
+    """Chay moi gio: dang bu loai bai nao den gio ma hom nay chua dang."""
+    now_vn = datetime.now(VN_TZ)
+    sch = CONFIG.get("schedule", {})
+    plan = [("news", sch.get("news_hour", 14), run_news),
+            ("sourcing", sch.get("sourcing_hour", 20), run_sourcing)]
+    for mode, hour, fn in plan:
+        if now_vn.hour >= hour and not _posted_today(state, mode, now_vn):
+            log(f"[i] {now_vn:%H:%M} gio VN - hom nay chua co bai {mode} -> dang")
+            fn(state)
+            return
+    log(f"[i] {now_vn:%H:%M} gio VN - chua den gio hoac da dang du, bo qua")
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("mode", choices=["news", "sourcing"])
+    ap.add_argument("mode", choices=["news", "sourcing", "auto"])
     args = ap.parse_args()
     state = load_state()
-    (run_news if args.mode == "news" else run_sourcing)(state)
+    {"news": run_news, "sourcing": run_sourcing, "auto": run_auto}[args.mode](state)
     if not DRY_RUN:
         save_state(state)
 
