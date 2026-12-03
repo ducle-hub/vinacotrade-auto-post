@@ -5,7 +5,7 @@
     "https://theloadstar.com/transpac-rates-still-on-the-slide-despite-prospect-of-more-us-tariffs/",
     "https://www.freightwaves.com/news/new-u-s-tariffs-on-china-goods-sets-up-another-trans-pacific-shipping-rush"
   ],
-  "topic_index": 1,
+  "topic_index": 2,
   "history": [
     {
       "t": 1796026909,
@@ -36,6 +36,12 @@
       "mode": "news",
       "title": "New U.S. tariffs on China goods sets up another trans-Pacific shipping rush",
       "id": "588221211031531_122202832370763638"
+    },
+    {
+      "t": 1796303862,
+      "mode": "sourcing",
+      "title": "Cashew nuts",
+      "id": "588221211031531_122202860666763638"
     }
   ]
 }
