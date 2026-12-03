@@ -2,7 +2,8 @@
   "seen_links": [
     "https://e.vnexpress.net/news/business/stavian-inaugurates-66-5-hectare-industrial-cluster-in-hung-yen-5149749.html",
     "https://www.freightwaves.com/news/hormuz-crisis-pushes-container-shipping-spot-rates-up-300-to-us-west-coast",
-    "https://theloadstar.com/transpac-rates-still-on-the-slide-despite-prospect-of-more-us-tariffs/"
+    "https://theloadstar.com/transpac-rates-still-on-the-slide-despite-prospect-of-more-us-tariffs/",
+    "https://www.freightwaves.com/news/new-u-s-tariffs-on-china-goods-sets-up-another-trans-pacific-shipping-rush"
   ],
   "topic_index": 1,
   "history": [
@@ -29,6 +30,12 @@
       "mode": "sourcing",
       "title": "Robusta coffee beans",
       "id": "588221211031531_122202741686763638"
+    },
+    {
+      "t": 1796282271,
+      "mode": "news",
+      "title": "New U.S. tariffs on China goods sets up another trans-Pacific shipping rush",
+      "id": "588221211031531_122202832370763638"
     }
   ]
 }
