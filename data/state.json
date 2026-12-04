@@ -6,7 +6,7 @@
     "https://www.freightwaves.com/news/new-u-s-tariffs-on-china-goods-sets-up-another-trans-pacific-shipping-rush",
     "https://e.vnexpress.net/news/business/vietnam-singapore-industrial-park-unveils-green-development-model-5152254.html"
   ],
-  "topic_index": 2,
+  "topic_index": 3,
   "history": [
     {
       "t": 1796026909,
@@ -49,6 +49,12 @@
       "mode": "news",
       "title": "Vietnam-Singapore Industrial Park unveils green development model",
       "id": "588221211031531_122202938780763638"
+    },
+    {
+      "t": 1796390263,
+      "mode": "sourcing",
+      "title": "Black pepper and spices",
+      "id": "588221211031531_122202969080763638"
     }
   ]
 }
