@@ -3,7 +3,8 @@
     "https://e.vnexpress.net/news/business/stavian-inaugurates-66-5-hectare-industrial-cluster-in-hung-yen-5149749.html",
     "https://www.freightwaves.com/news/hormuz-crisis-pushes-container-shipping-spot-rates-up-300-to-us-west-coast",
     "https://theloadstar.com/transpac-rates-still-on-the-slide-despite-prospect-of-more-us-tariffs/",
-    "https://www.freightwaves.com/news/new-u-s-tariffs-on-china-goods-sets-up-another-trans-pacific-shipping-rush"
+    "https://www.freightwaves.com/news/new-u-s-tariffs-on-china-goods-sets-up-another-trans-pacific-shipping-rush",
+    "https://e.vnexpress.net/news/business/vietnam-singapore-industrial-park-unveils-green-development-model-5152254.html"
   ],
   "topic_index": 2,
   "history": [
@@ -42,6 +43,12 @@
       "mode": "sourcing",
       "title": "Cashew nuts",
       "id": "588221211031531_122202860666763638"
+    },
+    {
+      "t": 1796368677,
+      "mode": "news",
+      "title": "Vietnam-Singapore Industrial Park unveils green development model",
+      "id": "588221211031531_122202938780763638"
     }
   ]
 }
