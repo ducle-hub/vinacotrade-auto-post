@@ -4,7 +4,8 @@
     "https://www.freightwaves.com/news/hormuz-crisis-pushes-container-shipping-spot-rates-up-300-to-us-west-coast",
     "https://theloadstar.com/transpac-rates-still-on-the-slide-despite-prospect-of-more-us-tariffs/",
     "https://www.freightwaves.com/news/new-u-s-tariffs-on-china-goods-sets-up-another-trans-pacific-shipping-rush",
-    "https://e.vnexpress.net/news/business/vietnam-singapore-industrial-park-unveils-green-development-model-5152254.html"
+    "https://e.vnexpress.net/news/business/vietnam-singapore-industrial-park-unveils-green-development-model-5152254.html",
+    "https://theloadstar.com/shippers-should-brace-for-spot-rate-hikes-and-tighter-space-pre-xmas/"
   ],
   "topic_index": 3,
   "history": [
@@ -55,6 +56,12 @@
       "mode": "sourcing",
       "title": "Black pepper and spices",
       "id": "588221211031531_122202969080763638"
+    },
+    {
+      "t": 1796455064,
+      "mode": "news",
+      "title": "Shippers should brace for spot rate hikes and tighter space pre-Xmas",
+      "id": "588221211031531_122203043414763638"
     }
   ]
 }
