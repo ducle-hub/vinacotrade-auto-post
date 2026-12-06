@@ -8,7 +8,7 @@
     "https://theloadstar.com/shippers-should-brace-for-spot-rate-hikes-and-tighter-space-pre-xmas/",
     "https://e.vnexpress.net/news/business/citi-sees-vietnam-south-korea-as-key-drivers-of-asian-growth-5152041.html"
   ],
-  "topic_index": 4,
+  "topic_index": 5,
   "history": [
     {
       "t": 1796026909,
@@ -75,6 +75,12 @@
       "mode": "news",
       "title": "Citi sees Vietnam, South Korea as key drivers of Asian growth",
       "id": "588221211031531_122203158134763638"
+    },
+    {
+      "t": 1796563060,
+      "mode": "sourcing",
+      "title": "Wooden furniture",
+      "id": "588221211031531_122203184936763638"
     }
   ]
 }
