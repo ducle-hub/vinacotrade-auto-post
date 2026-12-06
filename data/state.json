@@ -5,7 +5,8 @@
     "https://theloadstar.com/transpac-rates-still-on-the-slide-despite-prospect-of-more-us-tariffs/",
     "https://www.freightwaves.com/news/new-u-s-tariffs-on-china-goods-sets-up-another-trans-pacific-shipping-rush",
     "https://e.vnexpress.net/news/business/vietnam-singapore-industrial-park-unveils-green-development-model-5152254.html",
-    "https://theloadstar.com/shippers-should-brace-for-spot-rate-hikes-and-tighter-space-pre-xmas/"
+    "https://theloadstar.com/shippers-should-brace-for-spot-rate-hikes-and-tighter-space-pre-xmas/",
+    "https://e.vnexpress.net/news/business/citi-sees-vietnam-south-korea-as-key-drivers-of-asian-growth-5152041.html"
   ],
   "topic_index": 4,
   "history": [
@@ -68,6 +69,12 @@
       "mode": "sourcing",
       "title": "Jasmine and fragrant rice",
       "id": "588221211031531_122203070186763638"
+    },
+    {
+      "t": 1796541470,
+      "mode": "news",
+      "title": "Citi sees Vietnam, South Korea as key drivers of Asian growth",
+      "id": "588221211031531_122203158134763638"
     }
   ]
 }
