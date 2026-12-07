@@ -6,7 +6,8 @@
     "https://www.freightwaves.com/news/new-u-s-tariffs-on-china-goods-sets-up-another-trans-pacific-shipping-rush",
     "https://e.vnexpress.net/news/business/vietnam-singapore-industrial-park-unveils-green-development-model-5152254.html",
     "https://theloadstar.com/shippers-should-brace-for-spot-rate-hikes-and-tighter-space-pre-xmas/",
-    "https://e.vnexpress.net/news/business/citi-sees-vietnam-south-korea-as-key-drivers-of-asian-growth-5152041.html"
+    "https://e.vnexpress.net/news/business/citi-sees-vietnam-south-korea-as-key-drivers-of-asian-growth-5152041.html",
+    "https://theloadstar.com/congestion-bites-but-early-lunar-new-year-boosts-intra-asia-box-rates/"
   ],
   "topic_index": 5,
   "history": [
@@ -81,6 +82,12 @@
       "mode": "sourcing",
       "title": "Wooden furniture",
       "id": "588221211031531_122203184936763638"
+    },
+    {
+      "t": 1796627859,
+      "mode": "news",
+      "title": "Congestion bites, but early lunar new year boosts intra-Asia box rates",
+      "id": "588221211031531_122203265780763638"
     }
   ]
 }
