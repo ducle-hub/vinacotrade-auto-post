@@ -9,7 +9,7 @@
     "https://e.vnexpress.net/news/business/citi-sees-vietnam-south-korea-as-key-drivers-of-asian-growth-5152041.html",
     "https://theloadstar.com/congestion-bites-but-early-lunar-new-year-boosts-intra-asia-box-rates/"
   ],
-  "topic_index": 5,
+  "topic_index": 6,
   "history": [
     {
       "t": 1796026909,
@@ -88,6 +88,12 @@
       "mode": "news",
       "title": "Congestion bites, but early lunar new year boosts intra-Asia box rates",
       "id": "588221211031531_122203265780763638"
+    },
+    {
+      "t": 1796649463,
+      "mode": "sourcing",
+      "title": "Rattan, bamboo and seagrass handicrafts",
+      "id": "588221211031531_122203297700763638"
     }
   ]
 }
