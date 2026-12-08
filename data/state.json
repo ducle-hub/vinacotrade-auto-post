@@ -10,7 +10,7 @@
     "https://theloadstar.com/congestion-bites-but-early-lunar-new-year-boosts-intra-asia-box-rates/",
     "https://e.vnexpress.net/news/business/vietnam-shifts-toward-higher-value-electronics-manufacturing-digikey-executive-5153592.html"
   ],
-  "topic_index": 6,
+  "topic_index": 7,
   "history": [
     {
       "t": 1796026909,
@@ -101,6 +101,12 @@
       "mode": "news",
       "title": "Vietnam shifts toward higher-value electronics manufacturing: DigiKey executive",
       "id": "588221211031531_122203375754763638"
+    },
+    {
+      "t": 1796735859,
+      "mode": "sourcing",
+      "title": "Garments and apparel (OEM/ODM)",
+      "id": "588221211031531_122203403156763638"
     }
   ]
 }
