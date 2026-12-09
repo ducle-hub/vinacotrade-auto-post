@@ -11,7 +11,7 @@
     "https://e.vnexpress.net/news/business/vietnam-shifts-toward-higher-value-electronics-manufacturing-digikey-executive-5153592.html",
     "https://theloadstar.com/synchronised-capacity-step-up-on-east-west-box-trades-on-the-way/"
   ],
-  "topic_index": 7,
+  "topic_index": 8,
   "history": [
     {
       "t": 1796026909,
@@ -114,6 +114,12 @@
       "mode": "news",
       "title": "‘Synchronised capacity step-up’ on east-west box trades on the way",
       "id": "588221211031531_122203489976763638"
+    },
+    {
+      "t": 1796822262,
+      "mode": "sourcing",
+      "title": "Footwear and sneakers",
+      "id": "588221211031531_122203513274763638"
     }
   ]
 }
