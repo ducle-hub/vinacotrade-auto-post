@@ -8,7 +8,8 @@
     "https://theloadstar.com/shippers-should-brace-for-spot-rate-hikes-and-tighter-space-pre-xmas/",
     "https://e.vnexpress.net/news/business/citi-sees-vietnam-south-korea-as-key-drivers-of-asian-growth-5152041.html",
     "https://theloadstar.com/congestion-bites-but-early-lunar-new-year-boosts-intra-asia-box-rates/",
-    "https://e.vnexpress.net/news/business/vietnam-shifts-toward-higher-value-electronics-manufacturing-digikey-executive-5153592.html"
+    "https://e.vnexpress.net/news/business/vietnam-shifts-toward-higher-value-electronics-manufacturing-digikey-executive-5153592.html",
+    "https://theloadstar.com/synchronised-capacity-step-up-on-east-west-box-trades-on-the-way/"
   ],
   "topic_index": 7,
   "history": [
@@ -107,6 +108,12 @@
       "mode": "sourcing",
       "title": "Garments and apparel (OEM/ODM)",
       "id": "588221211031531_122203403156763638"
+    },
+    {
+      "t": 1796800662,
+      "mode": "news",
+      "title": "‘Synchronised capacity step-up’ on east-west box trades on the way",
+      "id": "588221211031531_122203489976763638"
     }
   ]
 }
