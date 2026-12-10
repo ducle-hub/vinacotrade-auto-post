@@ -9,7 +9,8 @@
     "https://e.vnexpress.net/news/business/citi-sees-vietnam-south-korea-as-key-drivers-of-asian-growth-5152041.html",
     "https://theloadstar.com/congestion-bites-but-early-lunar-new-year-boosts-intra-asia-box-rates/",
     "https://e.vnexpress.net/news/business/vietnam-shifts-toward-higher-value-electronics-manufacturing-digikey-executive-5153592.html",
-    "https://theloadstar.com/synchronised-capacity-step-up-on-east-west-box-trades-on-the-way/"
+    "https://theloadstar.com/synchronised-capacity-step-up-on-east-west-box-trades-on-the-way/",
+    "https://theloadstar.com/warning-to-importers-build-exit-clause-into-contracts-as-new-tariffs-loom/"
   ],
   "topic_index": 8,
   "history": [
@@ -120,6 +121,12 @@
       "mode": "sourcing",
       "title": "Footwear and sneakers",
       "id": "588221211031531_122203513274763638"
+    },
+    {
+      "t": 1796887063,
+      "mode": "news",
+      "title": "Warning to importers: build exit clause into contracts as new tariffs loom",
+      "id": "588221211031531_122203598528763638"
     }
   ]
 }
