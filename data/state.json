@@ -12,7 +12,7 @@
     "https://theloadstar.com/synchronised-capacity-step-up-on-east-west-box-trades-on-the-way/",
     "https://theloadstar.com/warning-to-importers-build-exit-clause-into-contracts-as-new-tariffs-loom/"
   ],
-  "topic_index": 8,
+  "topic_index": 9,
   "history": [
     {
       "t": 1796026909,
@@ -127,6 +127,12 @@
       "mode": "news",
       "title": "Warning to importers: build exit clause into contracts as new tariffs loom",
       "id": "588221211031531_122203598528763638"
+    },
+    {
+      "t": 1796908658,
+      "mode": "sourcing",
+      "title": "Ceramics and pottery (Bat Trang)",
+      "id": "588221211031531_122203628384763638"
     }
   ]
 }
