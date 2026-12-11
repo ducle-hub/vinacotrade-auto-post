@@ -10,7 +10,8 @@
     "https://theloadstar.com/congestion-bites-but-early-lunar-new-year-boosts-intra-asia-box-rates/",
     "https://e.vnexpress.net/news/business/vietnam-shifts-toward-higher-value-electronics-manufacturing-digikey-executive-5153592.html",
     "https://theloadstar.com/synchronised-capacity-step-up-on-east-west-box-trades-on-the-way/",
-    "https://theloadstar.com/warning-to-importers-build-exit-clause-into-contracts-as-new-tariffs-loom/"
+    "https://theloadstar.com/warning-to-importers-build-exit-clause-into-contracts-as-new-tariffs-loom/",
+    "https://e.vnexpress.net/news/business/economy/vietnam-us-wrap-up-reciprocal-trade-negotiations-5154186.html"
   ],
   "topic_index": 9,
   "history": [
@@ -133,6 +134,12 @@
       "mode": "sourcing",
       "title": "Ceramics and pottery (Bat Trang)",
       "id": "588221211031531_122203628384763638"
+    },
+    {
+      "t": 1796973475,
+      "mode": "news",
+      "title": "Vietnam, US wrap up reciprocal trade negotiations",
+      "id": "588221211031531_122203705562763638"
     }
   ]
 }
