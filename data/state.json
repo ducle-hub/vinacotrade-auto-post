@@ -13,7 +13,7 @@
     "https://theloadstar.com/warning-to-importers-build-exit-clause-into-contracts-as-new-tariffs-loom/",
     "https://e.vnexpress.net/news/business/economy/vietnam-us-wrap-up-reciprocal-trade-negotiations-5154186.html"
   ],
-  "topic_index": 9,
+  "topic_index": 10,
   "history": [
     {
       "t": 1796026909,
@@ -140,6 +140,12 @@
       "mode": "news",
       "title": "Vietnam, US wrap up reciprocal trade negotiations",
       "id": "588221211031531_122203705562763638"
+    },
+    {
+      "t": 1796995060,
+      "mode": "sourcing",
+      "title": "Frozen pangasius and shrimp",
+      "id": "588221211031531_122203732370763638"
     }
   ]
 }
