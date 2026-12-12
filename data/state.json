@@ -14,7 +14,7 @@
     "https://e.vnexpress.net/news/business/economy/vietnam-us-wrap-up-reciprocal-trade-negotiations-5154186.html",
     "https://theloadstar.com/peak-season-that-just-wont-stop-piles-pressure-on-us-intermodal-system/"
   ],
-  "topic_index": 10,
+  "topic_index": 11,
   "history": [
     {
       "t": 1796026909,
@@ -153,6 +153,12 @@
       "mode": "news",
       "title": "‘Peak season that just won’t stop’ piles pressure on US intermodal system",
       "id": "588221211031531_122203806962763638"
+    },
+    {
+      "t": 1797081457,
+      "mode": "sourcing",
+      "title": "Dried fruits and fruit snacks",
+      "id": "588221211031531_122203832618763638"
     }
   ]
 }
