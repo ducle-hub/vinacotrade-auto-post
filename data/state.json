@@ -11,7 +11,8 @@
     "https://e.vnexpress.net/news/business/vietnam-shifts-toward-higher-value-electronics-manufacturing-digikey-executive-5153592.html",
     "https://theloadstar.com/synchronised-capacity-step-up-on-east-west-box-trades-on-the-way/",
     "https://theloadstar.com/warning-to-importers-build-exit-clause-into-contracts-as-new-tariffs-loom/",
-    "https://e.vnexpress.net/news/business/economy/vietnam-us-wrap-up-reciprocal-trade-negotiations-5154186.html"
+    "https://e.vnexpress.net/news/business/economy/vietnam-us-wrap-up-reciprocal-trade-negotiations-5154186.html",
+    "https://theloadstar.com/peak-season-that-just-wont-stop-piles-pressure-on-us-intermodal-system/"
   ],
   "topic_index": 10,
   "history": [
@@ -146,6 +147,12 @@
       "mode": "sourcing",
       "title": "Frozen pangasius and shrimp",
       "id": "588221211031531_122203732370763638"
+    },
+    {
+      "t": 1797059877,
+      "mode": "news",
+      "title": "‘Peak season that just won’t stop’ piles pressure on US intermodal system",
+      "id": "588221211031531_122203806962763638"
     }
   ]
 }
