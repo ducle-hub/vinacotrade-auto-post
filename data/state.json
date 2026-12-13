@@ -15,7 +15,7 @@
     "https://theloadstar.com/peak-season-that-just-wont-stop-piles-pressure-on-us-intermodal-system/",
     "https://e.vnexpress.net/news/business/economy/us-to-sign-trade-deal-with-vietnam-next-week-5155579.html"
   ],
-  "topic_index": 11,
+  "topic_index": 12,
   "history": [
     {
       "t": 1796026909,
@@ -166,6 +166,12 @@
       "mode": "news",
       "title": "US to sign trade deal with Vietnam next week",
       "id": "588221211031531_122203917326763638"
+    },
+    {
+      "t": 1797167860,
+      "mode": "sourcing",
+      "title": "Dragon fruit and fresh tropical fruit",
+      "id": "588221211031531_122203945376763638"
     }
   ]
 }
