@@ -16,7 +16,7 @@
     "https://e.vnexpress.net/news/business/economy/us-to-sign-trade-deal-with-vietnam-next-week-5155579.html",
     "https://theloadstar.com/spot-rates-diverge-but-costs-set-to-rise-during-pre-peak-season-ramp-up/"
   ],
-  "topic_index": 12,
+  "topic_index": 13,
   "history": [
     {
       "t": 1796026909,
@@ -179,6 +179,12 @@
       "mode": "news",
       "title": "Spot rates diverge, but costs set to rise during ‘pre-peak season ramp-up’",
       "id": "588221211031531_122204016338763638"
+    },
+    {
+      "t": 1797254263,
+      "mode": "sourcing",
+      "title": "Coconut products",
+      "id": "588221211031531_122204051444763638"
     }
   ]
 }
