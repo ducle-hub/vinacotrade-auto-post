@@ -13,7 +13,8 @@
     "https://theloadstar.com/warning-to-importers-build-exit-clause-into-contracts-as-new-tariffs-loom/",
     "https://e.vnexpress.net/news/business/economy/vietnam-us-wrap-up-reciprocal-trade-negotiations-5154186.html",
     "https://theloadstar.com/peak-season-that-just-wont-stop-piles-pressure-on-us-intermodal-system/",
-    "https://e.vnexpress.net/news/business/economy/us-to-sign-trade-deal-with-vietnam-next-week-5155579.html"
+    "https://e.vnexpress.net/news/business/economy/us-to-sign-trade-deal-with-vietnam-next-week-5155579.html",
+    "https://theloadstar.com/spot-rates-diverge-but-costs-set-to-rise-during-pre-peak-season-ramp-up/"
   ],
   "topic_index": 12,
   "history": [
@@ -172,6 +173,12 @@
       "mode": "sourcing",
       "title": "Dragon fruit and fresh tropical fruit",
       "id": "588221211031531_122203945376763638"
+    },
+    {
+      "t": 1797232669,
+      "mode": "news",
+      "title": "Spot rates diverge, but costs set to rise during ‘pre-peak season ramp-up’",
+      "id": "588221211031531_122204016338763638"
     }
   ]
 }
