@@ -14,7 +14,8 @@
     "https://e.vnexpress.net/news/business/economy/vietnam-us-wrap-up-reciprocal-trade-negotiations-5154186.html",
     "https://theloadstar.com/peak-season-that-just-wont-stop-piles-pressure-on-us-intermodal-system/",
     "https://e.vnexpress.net/news/business/economy/us-to-sign-trade-deal-with-vietnam-next-week-5155579.html",
-    "https://theloadstar.com/spot-rates-diverge-but-costs-set-to-rise-during-pre-peak-season-ramp-up/"
+    "https://theloadstar.com/spot-rates-diverge-but-costs-set-to-rise-during-pre-peak-season-ramp-up/",
+    "https://e.vnexpress.net/news/business/economy/vietnam-us-issue-joint-statement-announcing-conclusion-of-reciprocal-trade-negotiations-5156161.html"
   ],
   "topic_index": 13,
   "history": [
@@ -185,6 +186,12 @@
       "mode": "sourcing",
       "title": "Coconut products",
       "id": "588221211031531_122204051444763638"
+    },
+    {
+      "t": 1797319069,
+      "mode": "news",
+      "title": "Vietnam, US issue joint statement announcing conclusion of reciprocal trade negotiations",
+      "id": "588221211031531_122204137550763638"
     }
   ]
 }
