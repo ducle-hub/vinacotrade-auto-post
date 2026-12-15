@@ -17,7 +17,7 @@
     "https://theloadstar.com/spot-rates-diverge-but-costs-set-to-rise-during-pre-peak-season-ramp-up/",
     "https://e.vnexpress.net/news/business/economy/vietnam-us-issue-joint-statement-announcing-conclusion-of-reciprocal-trade-negotiations-5156161.html"
   ],
-  "topic_index": 13,
+  "topic_index": 14,
   "history": [
     {
       "t": 1796026909,
@@ -192,6 +192,12 @@
       "mode": "news",
       "title": "Vietnam, US issue joint statement announcing conclusion of reciprocal trade negotiations",
       "id": "588221211031531_122204137550763638"
+    },
+    {
+      "t": 1797340660,
+      "mode": "sourcing",
+      "title": "Cinnamon and star anise",
+      "id": "588221211031531_122204164736763638"
     }
   ]
 }
