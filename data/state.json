@@ -15,7 +15,8 @@
     "https://theloadstar.com/peak-season-that-just-wont-stop-piles-pressure-on-us-intermodal-system/",
     "https://e.vnexpress.net/news/business/economy/us-to-sign-trade-deal-with-vietnam-next-week-5155579.html",
     "https://theloadstar.com/spot-rates-diverge-but-costs-set-to-rise-during-pre-peak-season-ramp-up/",
-    "https://e.vnexpress.net/news/business/economy/vietnam-us-issue-joint-statement-announcing-conclusion-of-reciprocal-trade-negotiations-5156161.html"
+    "https://e.vnexpress.net/news/business/economy/vietnam-us-issue-joint-statement-announcing-conclusion-of-reciprocal-trade-negotiations-5156161.html",
+    "https://theloadstar.com/bottlenecks-fuel-surge-in-freight-rates-across-ex-asia-lanes/"
   ],
   "topic_index": 14,
   "history": [
@@ -198,6 +199,12 @@
       "mode": "sourcing",
       "title": "Cinnamon and star anise",
       "id": "588221211031531_122204164736763638"
+    },
+    {
+      "t": 1797405467,
+      "mode": "news",
+      "title": "Bottlenecks fuel surge in freight rates across ex-Asia lanes",
+      "id": "588221211031531_122204251826763638"
     }
   ]
 }
