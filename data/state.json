@@ -18,7 +18,7 @@
     "https://e.vnexpress.net/news/business/economy/vietnam-us-issue-joint-statement-announcing-conclusion-of-reciprocal-trade-negotiations-5156161.html",
     "https://theloadstar.com/bottlenecks-fuel-surge-in-freight-rates-across-ex-asia-lanes/"
   ],
-  "topic_index": 14,
+  "topic_index": 15,
   "history": [
     {
       "t": 1796026909,
@@ -205,6 +205,12 @@
       "mode": "news",
       "title": "Bottlenecks fuel surge in freight rates across ex-Asia lanes",
       "id": "588221211031531_122204251826763638"
+    },
+    {
+      "t": 1797427063,
+      "mode": "sourcing",
+      "title": "Instant noodles and packaged food",
+      "id": "588221211031531_122204280932763638"
     }
   ]
 }
