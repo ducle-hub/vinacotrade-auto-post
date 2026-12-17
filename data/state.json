@@ -19,7 +19,7 @@
     "https://theloadstar.com/bottlenecks-fuel-surge-in-freight-rates-across-ex-asia-lanes/",
     "https://theloadstar.com/us-cargo-giants-eye-vietnams-booming-ai-exports-as-local-airlines-play-catch-up/"
   ],
-  "topic_index": 15,
+  "topic_index": 16,
   "history": [
     {
       "t": 1796026909,
@@ -218,6 +218,12 @@
       "mode": "news",
       "title": "US cargo giants eye Vietnam’s booming AI exports as local airlines play catch-up",
       "id": "588221211031531_122204367302763638"
+    },
+    {
+      "t": 1797513318,
+      "mode": "sourcing",
+      "title": "Textiles and yarn",
+      "id": "588221211031531_122204394344763638"
     }
   ]
 }
