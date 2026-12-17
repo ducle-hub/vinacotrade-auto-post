@@ -16,7 +16,8 @@
     "https://e.vnexpress.net/news/business/economy/us-to-sign-trade-deal-with-vietnam-next-week-5155579.html",
     "https://theloadstar.com/spot-rates-diverge-but-costs-set-to-rise-during-pre-peak-season-ramp-up/",
     "https://e.vnexpress.net/news/business/economy/vietnam-us-issue-joint-statement-announcing-conclusion-of-reciprocal-trade-negotiations-5156161.html",
-    "https://theloadstar.com/bottlenecks-fuel-surge-in-freight-rates-across-ex-asia-lanes/"
+    "https://theloadstar.com/bottlenecks-fuel-surge-in-freight-rates-across-ex-asia-lanes/",
+    "https://theloadstar.com/us-cargo-giants-eye-vietnams-booming-ai-exports-as-local-airlines-play-catch-up/"
   ],
   "topic_index": 15,
   "history": [
@@ -211,6 +212,12 @@
       "mode": "sourcing",
       "title": "Instant noodles and packaged food",
       "id": "588221211031531_122204280932763638"
+    },
+    {
+      "t": 1797491875,
+      "mode": "news",
+      "title": "US cargo giants eye Vietnam’s booming AI exports as local airlines play catch-up",
+      "id": "588221211031531_122204367302763638"
     }
   ]
 }
