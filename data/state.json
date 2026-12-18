@@ -17,7 +17,8 @@
     "https://theloadstar.com/spot-rates-diverge-but-costs-set-to-rise-during-pre-peak-season-ramp-up/",
     "https://e.vnexpress.net/news/business/economy/vietnam-us-issue-joint-statement-announcing-conclusion-of-reciprocal-trade-negotiations-5156161.html",
     "https://theloadstar.com/bottlenecks-fuel-surge-in-freight-rates-across-ex-asia-lanes/",
-    "https://theloadstar.com/us-cargo-giants-eye-vietnams-booming-ai-exports-as-local-airlines-play-catch-up/"
+    "https://theloadstar.com/us-cargo-giants-eye-vietnams-booming-ai-exports-as-local-airlines-play-catch-up/",
+    "https://www.freightwaves.com/news/fedex-atlas-air-to-help-vietnam-airlines-develop-air-cargo-business"
   ],
   "topic_index": 16,
   "history": [
@@ -224,6 +225,12 @@
       "mode": "sourcing",
       "title": "Textiles and yarn",
       "id": "588221211031531_122204394344763638"
+    },
+    {
+      "t": 1797578285,
+      "mode": "news",
+      "title": "FedEx, Atlas Air to help Vietnam Airlines develop air cargo business",
+      "id": "588221211031531_122204496710763638"
     }
   ]
 }
