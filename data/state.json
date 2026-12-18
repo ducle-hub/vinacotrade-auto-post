@@ -20,7 +20,7 @@
     "https://theloadstar.com/us-cargo-giants-eye-vietnams-booming-ai-exports-as-local-airlines-play-catch-up/",
     "https://www.freightwaves.com/news/fedex-atlas-air-to-help-vietnam-airlines-develop-air-cargo-business"
   ],
-  "topic_index": 16,
+  "topic_index": 17,
   "history": [
     {
       "t": 1796026909,
@@ -231,6 +231,12 @@
       "mode": "news",
       "title": "FedEx, Atlas Air to help Vietnam Airlines develop air cargo business",
       "id": "588221211031531_122204496710763638"
+    },
+    {
+      "t": 1797599864,
+      "mode": "sourcing",
+      "title": "Bags, backpacks and luggage",
+      "id": "588221211031531_122204522696763638"
     }
   ]
 }
