@@ -21,7 +21,7 @@
     "https://www.freightwaves.com/news/fedex-atlas-air-to-help-vietnam-airlines-develop-air-cargo-business",
     "https://theloadstar.com/fears-a-pre-cny-shipping-rush-could-increase-port-congestion/"
   ],
-  "topic_index": 17,
+  "topic_index": 18,
   "history": [
     {
       "t": 1796026909,
@@ -244,6 +244,12 @@
       "mode": "news",
       "title": "Fears a pre-CNY shipping rush could increase port congestion",
       "id": "588221211031531_122204598044763638"
+    },
+    {
+      "t": 1797686268,
+      "mode": "sourcing",
+      "title": "Home textiles and bedding",
+      "id": "588221211031531_122204623958763638"
     }
   ]
 }
