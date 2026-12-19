@@ -18,7 +18,8 @@
     "https://e.vnexpress.net/news/business/economy/vietnam-us-issue-joint-statement-announcing-conclusion-of-reciprocal-trade-negotiations-5156161.html",
     "https://theloadstar.com/bottlenecks-fuel-surge-in-freight-rates-across-ex-asia-lanes/",
     "https://theloadstar.com/us-cargo-giants-eye-vietnams-booming-ai-exports-as-local-airlines-play-catch-up/",
-    "https://www.freightwaves.com/news/fedex-atlas-air-to-help-vietnam-airlines-develop-air-cargo-business"
+    "https://www.freightwaves.com/news/fedex-atlas-air-to-help-vietnam-airlines-develop-air-cargo-business",
+    "https://theloadstar.com/fears-a-pre-cny-shipping-rush-could-increase-port-congestion/"
   ],
   "topic_index": 17,
   "history": [
@@ -237,6 +238,12 @@
       "mode": "sourcing",
       "title": "Bags, backpacks and luggage",
       "id": "588221211031531_122204522696763638"
+    },
+    {
+      "t": 1797664671,
+      "mode": "news",
+      "title": "Fears a pre-CNY shipping rush could increase port congestion",
+      "id": "588221211031531_122204598044763638"
     }
   ]
 }
