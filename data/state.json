@@ -19,7 +19,8 @@
     "https://theloadstar.com/bottlenecks-fuel-surge-in-freight-rates-across-ex-asia-lanes/",
     "https://theloadstar.com/us-cargo-giants-eye-vietnams-booming-ai-exports-as-local-airlines-play-catch-up/",
     "https://www.freightwaves.com/news/fedex-atlas-air-to-help-vietnam-airlines-develop-air-cargo-business",
-    "https://theloadstar.com/fears-a-pre-cny-shipping-rush-could-increase-port-congestion/"
+    "https://theloadstar.com/fears-a-pre-cny-shipping-rush-could-increase-port-congestion/",
+    "https://theloadstar.com/ocean-carriers-pile-on-rate-hikes-and-surcharges-as-bookings-accelerate/"
   ],
   "topic_index": 18,
   "history": [
@@ -250,6 +251,12 @@
       "mode": "sourcing",
       "title": "Home textiles and bedding",
       "id": "588221211031531_122204623958763638"
+    },
+    {
+      "t": 1797751069,
+      "mode": "news",
+      "title": "Ocean carriers pile on rate hikes and surcharges as bookings accelerate",
+      "id": "588221211031531_122204702108763638"
     }
   ]
 }
