@@ -22,7 +22,7 @@
     "https://theloadstar.com/fears-a-pre-cny-shipping-rush-could-increase-port-congestion/",
     "https://theloadstar.com/ocean-carriers-pile-on-rate-hikes-and-surcharges-as-bookings-accelerate/"
   ],
-  "topic_index": 18,
+  "topic_index": 19,
   "history": [
     {
       "t": 1796026909,
@@ -257,6 +257,12 @@
       "mode": "news",
       "title": "Ocean carriers pile on rate hikes and surcharges as bookings accelerate",
       "id": "588221211031531_122204702108763638"
+    },
+    {
+      "t": 1797772665,
+      "mode": "sourcing",
+      "title": "Plastic household products",
+      "id": "588221211031531_122204727566763638"
     }
   ]
 }
