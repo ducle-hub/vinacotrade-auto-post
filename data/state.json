@@ -21,7 +21,8 @@
     "https://www.freightwaves.com/news/fedex-atlas-air-to-help-vietnam-airlines-develop-air-cargo-business",
     "https://theloadstar.com/fears-a-pre-cny-shipping-rush-could-increase-port-congestion/",
     "https://theloadstar.com/ocean-carriers-pile-on-rate-hikes-and-surcharges-as-bookings-accelerate/",
-    "https://theloadstar.com/carriers-launch-more-intra-asia-services-as-rates-hold-pre-cny/"
+    "https://theloadstar.com/carriers-launch-more-intra-asia-services-as-rates-hold-pre-cny/",
+    "https://e.vnexpress.net/news/business/economy/vietnam-trade-projected-to-hit-record-1-25-trillion-this-year-5158537.html"
   ],
   "topic_index": 20,
   "history": [
@@ -276,6 +277,12 @@
       "mode": "sourcing",
       "title": "Stone and marble products",
       "id": "588221211031531_122204827604763638"
+    },
+    {
+      "t": 1797923871,
+      "mode": "news",
+      "title": "Vietnam trade projected to hit record $1.25 trillion this year",
+      "id": "588221211031531_122204919458763638"
     }
   ]
 }
