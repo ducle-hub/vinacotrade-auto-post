@@ -22,7 +22,8 @@
     "https://theloadstar.com/fears-a-pre-cny-shipping-rush-could-increase-port-congestion/",
     "https://theloadstar.com/ocean-carriers-pile-on-rate-hikes-and-surcharges-as-bookings-accelerate/",
     "https://theloadstar.com/carriers-launch-more-intra-asia-services-as-rates-hold-pre-cny/",
-    "https://e.vnexpress.net/news/business/economy/vietnam-trade-projected-to-hit-record-1-25-trillion-this-year-5158537.html"
+    "https://e.vnexpress.net/news/business/economy/vietnam-trade-projected-to-hit-record-1-25-trillion-this-year-5158537.html",
+    "https://e.vnexpress.net/news/business/economy/glass-exports-hit-record-1-5b-in-11-months-5158990.html"
   ],
   "topic_index": 21,
   "history": [
@@ -289,6 +290,12 @@
       "mode": "sourcing",
       "title": "Electronics components and assembly",
       "id": "588221211031531_122204946782763638"
+    },
+    {
+      "t": 1798010271,
+      "mode": "news",
+      "title": "Glass exports hit record $1.5B in 11 months",
+      "id": "588221211031531_122205024998763638"
     }
   ]
 }
