@@ -26,7 +26,7 @@
     "https://e.vnexpress.net/news/business/economy/glass-exports-hit-record-1-5b-in-11-months-5158990.html",
     "https://www.freightwaves.com/news/demand-and-tariff-fears-push-asia-us-ocean-container-spot-rates-up-3-to-6811"
   ],
-  "topic_index": 22,
+  "topic_index": 23,
   "history": [
     {
       "t": 1796026909,
@@ -309,6 +309,12 @@
       "mode": "news",
       "title": "Demand and tariff fears push Asia-US ocean container spot rates up 3% to $6,811",
       "id": "588221211031531_122205126722763638"
+    },
+    {
+      "t": 1798118264,
+      "mode": "sourcing",
+      "title": "Natural rubber and rubber products",
+      "id": "588221211031531_122205149054763638"
     }
   ]
 }
