@@ -24,7 +24,8 @@
     "https://theloadstar.com/carriers-launch-more-intra-asia-services-as-rates-hold-pre-cny/",
     "https://e.vnexpress.net/news/business/economy/vietnam-trade-projected-to-hit-record-1-25-trillion-this-year-5158537.html",
     "https://e.vnexpress.net/news/business/economy/glass-exports-hit-record-1-5b-in-11-months-5158990.html",
-    "https://www.freightwaves.com/news/demand-and-tariff-fears-push-asia-us-ocean-container-spot-rates-up-3-to-6811"
+    "https://www.freightwaves.com/news/demand-and-tariff-fears-push-asia-us-ocean-container-spot-rates-up-3-to-6811",
+    "https://e.vnexpress.net/news/business/five-checks-for-importers-sourcing-halal-rice-from-vietnam-5160124.html"
   ],
   "topic_index": 23,
   "history": [
@@ -315,6 +316,12 @@
       "mode": "sourcing",
       "title": "Natural rubber and rubber products",
       "id": "588221211031531_122205149054763638"
+    },
+    {
+      "t": 1798183079,
+      "mode": "news",
+      "title": "Five checks for importers sourcing halal rice from Vietnam",
+      "id": "588221211031531_122205229508763638"
     }
   ]
 }
