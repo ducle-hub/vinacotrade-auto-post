@@ -27,7 +27,7 @@
     "https://www.freightwaves.com/news/demand-and-tariff-fears-push-asia-us-ocean-container-spot-rates-up-3-to-6811",
     "https://e.vnexpress.net/news/business/five-checks-for-importers-sourcing-halal-rice-from-vietnam-5160124.html"
   ],
-  "topic_index": 23,
+  "topic_index": 24,
   "history": [
     {
       "t": 1796026909,
@@ -322,6 +322,12 @@
       "mode": "news",
       "title": "Five checks for importers sourcing halal rice from Vietnam",
       "id": "588221211031531_122205229508763638"
+    },
+    {
+      "t": 1798204663,
+      "mode": "sourcing",
+      "title": "Tea (green tea, oolong)",
+      "id": "588221211031531_122205255872763638"
     }
   ]
 }
