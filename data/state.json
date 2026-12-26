@@ -28,7 +28,7 @@
     "https://e.vnexpress.net/news/business/five-checks-for-importers-sourcing-halal-rice-from-vietnam-5160124.html",
     "https://theloadstar.com/transpacific-space-squeeze-persists-despite-surge-in-fleet-capacity/"
   ],
-  "topic_index": 24,
+  "topic_index": 25,
   "history": [
     {
       "t": 1796026909,
@@ -335,6 +335,12 @@
       "mode": "news",
       "title": "Transpacific space squeeze persists despite surge in fleet capacity",
       "id": "588221211031531_122205327980763638"
+    },
+    {
+      "t": 1798290901,
+      "mode": "sourcing",
+      "title": "Cosmetics and natural skincare (OEM)",
+      "id": "588221211031531_122205349772763638"
     }
   ]
 }
