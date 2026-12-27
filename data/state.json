@@ -29,7 +29,7 @@
     "https://theloadstar.com/transpacific-space-squeeze-persists-despite-surge-in-fleet-capacity/",
     "https://theloadstar.com/scan-global-the-freight-market-paradox-heading-into-2027/"
   ],
-  "topic_index": 25,
+  "topic_index": 26,
   "history": [
     {
       "t": 1796026909,
@@ -348,6 +348,12 @@
       "mode": "news",
       "title": "Scan Global: The freight market paradox heading into 2027",
       "id": "588221211031531_122205465938763638"
+    },
+    {
+      "t": 1798377465,
+      "mode": "sourcing",
+      "title": "Steel and metal fabrication",
+      "id": "588221211031531_122205498074763638"
     }
   ]
 }
