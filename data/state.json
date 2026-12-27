@@ -26,7 +26,8 @@
     "https://e.vnexpress.net/news/business/economy/glass-exports-hit-record-1-5b-in-11-months-5158990.html",
     "https://www.freightwaves.com/news/demand-and-tariff-fears-push-asia-us-ocean-container-spot-rates-up-3-to-6811",
     "https://e.vnexpress.net/news/business/five-checks-for-importers-sourcing-halal-rice-from-vietnam-5160124.html",
-    "https://theloadstar.com/transpacific-space-squeeze-persists-despite-surge-in-fleet-capacity/"
+    "https://theloadstar.com/transpacific-space-squeeze-persists-despite-surge-in-fleet-capacity/",
+    "https://theloadstar.com/scan-global-the-freight-market-paradox-heading-into-2027/"
   ],
   "topic_index": 25,
   "history": [
@@ -341,6 +342,12 @@
       "mode": "sourcing",
       "title": "Cosmetics and natural skincare (OEM)",
       "id": "588221211031531_122205349772763638"
+    },
+    {
+      "t": 1798355872,
+      "mode": "news",
+      "title": "Scan Global: The freight market paradox heading into 2027",
+      "id": "588221211031531_122205465938763638"
     }
   ]
 }
