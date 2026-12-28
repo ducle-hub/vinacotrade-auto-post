@@ -30,7 +30,7 @@
     "https://theloadstar.com/scan-global-the-freight-market-paradox-heading-into-2027/",
     "https://e.vnexpress.net/news/business/economy/vietnam-set-to-surpass-thailand-as-southeast-asia-s-second-largest-economy-by-purchasing-power-5160229.html"
   ],
-  "topic_index": 26,
+  "topic_index": 27,
   "history": [
     {
       "t": 1796026909,
@@ -361,6 +361,12 @@
       "mode": "news",
       "title": "Vietnam set to surpass Thailand as Southeast Asia’s second-largest economy by purchasing power",
       "id": "588221211031531_122205571148763638"
+    },
+    {
+      "t": 1798463864,
+      "mode": "sourcing",
+      "title": "Lacquerware and home decor",
+      "id": "588221211031531_122205598718763638"
     }
   ]
 }
