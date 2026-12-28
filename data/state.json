@@ -27,7 +27,8 @@
     "https://www.freightwaves.com/news/demand-and-tariff-fears-push-asia-us-ocean-container-spot-rates-up-3-to-6811",
     "https://e.vnexpress.net/news/business/five-checks-for-importers-sourcing-halal-rice-from-vietnam-5160124.html",
     "https://theloadstar.com/transpacific-space-squeeze-persists-despite-surge-in-fleet-capacity/",
-    "https://theloadstar.com/scan-global-the-freight-market-paradox-heading-into-2027/"
+    "https://theloadstar.com/scan-global-the-freight-market-paradox-heading-into-2027/",
+    "https://e.vnexpress.net/news/business/economy/vietnam-set-to-surpass-thailand-as-southeast-asia-s-second-largest-economy-by-purchasing-power-5160229.html"
   ],
   "topic_index": 26,
   "history": [
@@ -354,6 +355,12 @@
       "mode": "sourcing",
       "title": "Steel and metal fabrication",
       "id": "588221211031531_122205498074763638"
+    },
+    {
+      "t": 1798442265,
+      "mode": "news",
+      "title": "Vietnam set to surpass Thailand as Southeast Asia’s second-largest economy by purchasing power",
+      "id": "588221211031531_122205571148763638"
     }
   ]
 }
