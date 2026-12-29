@@ -28,7 +28,8 @@
     "https://e.vnexpress.net/news/business/five-checks-for-importers-sourcing-halal-rice-from-vietnam-5160124.html",
     "https://theloadstar.com/transpacific-space-squeeze-persists-despite-surge-in-fleet-capacity/",
     "https://theloadstar.com/scan-global-the-freight-market-paradox-heading-into-2027/",
-    "https://e.vnexpress.net/news/business/economy/vietnam-set-to-surpass-thailand-as-southeast-asia-s-second-largest-economy-by-purchasing-power-5160229.html"
+    "https://e.vnexpress.net/news/business/economy/vietnam-set-to-surpass-thailand-as-southeast-asia-s-second-largest-economy-by-purchasing-power-5160229.html",
+    "https://www.freightwaves.com/news/freight-costs-are-now-a-top-margin-threat-cfos-plan-to-raise-prices-by-4-in-2027"
   ],
   "topic_index": 27,
   "history": [
@@ -367,6 +368,12 @@
       "mode": "sourcing",
       "title": "Lacquerware and home decor",
       "id": "588221211031531_122205598718763638"
+    },
+    {
+      "t": 1798528535,
+      "mode": "news",
+      "title": "Freight costs are now a top margin threat, CFOs plan to raise prices by 4% in 2027",
+      "id": "588221211031531_122205691940763638"
     }
   ]
 }
