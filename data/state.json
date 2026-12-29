@@ -31,7 +31,7 @@
     "https://e.vnexpress.net/news/business/economy/vietnam-set-to-surpass-thailand-as-southeast-asia-s-second-largest-economy-by-purchasing-power-5160229.html",
     "https://www.freightwaves.com/news/freight-costs-are-now-a-top-margin-threat-cfos-plan-to-raise-prices-by-4-in-2027"
   ],
-  "topic_index": 27,
+  "topic_index": 28,
   "history": [
     {
       "t": 1796026909,
@@ -374,6 +374,12 @@
       "mode": "news",
       "title": "Freight costs are now a top margin threat, CFOs plan to raise prices by 4% in 2027",
       "id": "588221211031531_122205691940763638"
+    },
+    {
+      "t": 1798550262,
+      "mode": "sourcing",
+      "title": "Silk products",
+      "id": "588221211031531_122205719612763638"
     }
   ]
 }
