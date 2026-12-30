@@ -32,7 +32,7 @@
     "https://www.freightwaves.com/news/freight-costs-are-now-a-top-margin-threat-cfos-plan-to-raise-prices-by-4-in-2027",
     "https://www.freightwaves.com/news/asia-us-west-coast-container-rates-climb-for-second-week-on-pre-lunar-new-year-demand-tariff-fears"
   ],
-  "topic_index": 28,
+  "topic_index": 29,
   "history": [
     {
       "t": 1796026909,
@@ -387,6 +387,12 @@
       "mode": "news",
       "title": "Asia-US West Coast container rates climb for second week on pre-Lunar New Year demand, tariff fears",
       "id": "588221211031531_122205807278763638"
+    },
+    {
+      "t": 1798636666,
+      "mode": "sourcing",
+      "title": "Seafood snacks and dried seafood",
+      "id": "588221211031531_122205834002763638"
     }
   ]
 }
