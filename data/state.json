@@ -33,7 +33,7 @@
     "https://www.freightwaves.com/news/asia-us-west-coast-container-rates-climb-for-second-week-on-pre-lunar-new-year-demand-tariff-fears",
     "https://e.vnexpress.net/news/business/vietnamese-furniture-exporters-adapt-to-us-color-trends-for-2027-5161830.html"
   ],
-  "topic_index": 29,
+  "topic_index": 30,
   "history": [
     {
       "t": 1796026909,
@@ -400,6 +400,12 @@
       "mode": "news",
       "title": "Vietnamese furniture exporters adapt to US color trends for 2027",
       "id": "588221211031531_122205927674763638"
+    },
+    {
+      "t": 1798730458,
+      "mode": "sourcing",
+      "title": "Wood pellets and biomass",
+      "id": "588221211031531_122205961976763638"
     }
   ]
 }
