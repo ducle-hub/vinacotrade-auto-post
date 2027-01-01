@@ -31,7 +31,8 @@
     "https://e.vnexpress.net/news/business/economy/vietnam-set-to-surpass-thailand-as-southeast-asia-s-second-largest-economy-by-purchasing-power-5160229.html",
     "https://www.freightwaves.com/news/freight-costs-are-now-a-top-margin-threat-cfos-plan-to-raise-prices-by-4-in-2027",
     "https://www.freightwaves.com/news/asia-us-west-coast-container-rates-climb-for-second-week-on-pre-lunar-new-year-demand-tariff-fears",
-    "https://e.vnexpress.net/news/business/vietnamese-furniture-exporters-adapt-to-us-color-trends-for-2027-5161830.html"
+    "https://e.vnexpress.net/news/business/vietnamese-furniture-exporters-adapt-to-us-color-trends-for-2027-5161830.html",
+    "https://e.vnexpress.net/news/business/economy/fruit-vegetable-exports-top-10b-for-first-time-5161695.html"
   ],
   "topic_index": 30,
   "history": [
@@ -406,6 +407,12 @@
       "mode": "sourcing",
       "title": "Wood pellets and biomass",
       "id": "588221211031531_122205961976763638"
+    },
+    {
+      "t": 1798786929,
+      "mode": "news",
+      "title": "Fruit, vegetable exports top $10B for first time",
+      "id": "588221211031531_122206032110763638"
     }
   ]
 }
