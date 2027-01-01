@@ -34,7 +34,7 @@
     "https://e.vnexpress.net/news/business/vietnamese-furniture-exporters-adapt-to-us-color-trends-for-2027-5161830.html",
     "https://e.vnexpress.net/news/business/economy/fruit-vegetable-exports-top-10b-for-first-time-5161695.html"
   ],
-  "topic_index": 30,
+  "topic_index": 1,
   "history": [
     {
       "t": 1796026909,
@@ -413,6 +413,12 @@
       "mode": "news",
       "title": "Fruit, vegetable exports top $10B for first time",
       "id": "588221211031531_122206032110763638"
+    },
+    {
+      "t": 1798818723,
+      "mode": "sourcing",
+      "title": "Robusta coffee beans",
+      "id": "588221211031531_122206072340763638"
     }
   ]
 }
