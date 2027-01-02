@@ -32,7 +32,8 @@
     "https://www.freightwaves.com/news/freight-costs-are-now-a-top-margin-threat-cfos-plan-to-raise-prices-by-4-in-2027",
     "https://www.freightwaves.com/news/asia-us-west-coast-container-rates-climb-for-second-week-on-pre-lunar-new-year-demand-tariff-fears",
     "https://e.vnexpress.net/news/business/vietnamese-furniture-exporters-adapt-to-us-color-trends-for-2027-5161830.html",
-    "https://e.vnexpress.net/news/business/economy/fruit-vegetable-exports-top-10b-for-first-time-5161695.html"
+    "https://e.vnexpress.net/news/business/economy/fruit-vegetable-exports-top-10b-for-first-time-5161695.html",
+    "https://theloadstar.com/forwarders-warned-over-customs-liability-as-us-enforcement-bites/"
   ],
   "topic_index": 1,
   "history": [
@@ -419,6 +420,12 @@
       "mode": "sourcing",
       "title": "Robusta coffee beans",
       "id": "588221211031531_122206072340763638"
+    },
+    {
+      "t": 1798900556,
+      "mode": "news",
+      "title": "Forwarders warned over customs liability as US enforcement bites",
+      "id": "588221211031531_122206168730763638"
     }
   ]
 }
